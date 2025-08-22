@@ -1,0 +1,456 @@
+/* Estilos globais e melhorias para o Worship Planner */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  line-height: 1.6;
+}
+
+/* Melhorias na navbar */
+nav {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* Estilização do hero section */
+header h1 {
+  background: linear-gradient(90deg, #333, #6f68dd);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Melhorias nos cards */
+.card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+/* Efeito nos botões */
+button {
+  transition: all 0.2s ease;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Animações suaves para as seções */
+section {
+  scroll-margin-top: 80px;
+}
+
+.fade-in {
+  animation: fadeIn 0.6s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Melhorias no modal de política de privacidade */
+.prose h5 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.prose ul {
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Destaque para o plano Essencial */
+.highlight-plan {
+  position: relative;
+  overflow: hidden;
+}
+
+.highlight-plan::before {
+  content: "Mais Popular";
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: #6f68dd;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.75rem;
+  border-bottom-left-radius: 0.5rem;
+}
+
+/* Responsividade melhorada */
+@media (max-width: 768px) {
+  .highlight-plan::before {
+    font-size: 0.7rem;
+    padding: 0.2rem 0.5rem;
+  }
+}
+
+/* Estilização para ícones */
+.icon-gradient {
+  background: linear-gradient(135deg, #6f68dd, #9d99e6);
+  color: white;
+}
+
+/* Efeito de foco acessível */
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #6f68dd;
+  outline-offset: 2px;
+}
+
+/* Melhorias de legibilidade */
+.text-neutral-700 {
+  color: #4a5568;
+}
+
+/* Loading states */
+.loading {
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+/* Animações de entrada suaves */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-up {
+  animation: slideUp 0.5s ease forwards;
+}
+
+/* Transição para o modal */
+.modal-enter {
+  opacity: 0;
+}
+
+.modal-enter-active {
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+.modal-exit {
+  opacity: 1;
+}
+
+.modal-exit-active {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+/* ===== App.css ===== */
+
+/* Reset e base */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #ffffff;
+  color: #0C0C0C;
+}
+
+/* Navbar */
+nav a {
+  transition: opacity 0.2s ease;
+}
+
+nav a:hover {
+  opacity: 0.7;
+}
+
+nav button {
+  transition: opacity 0.2s ease;
+}
+
+/* Hero */
+header h1 {
+  line-height: 1.2;
+}
+
+header p {
+  max-width: 500px;
+}
+
+/* Cards */
+.card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Features */
+.icon-gradient {
+  background: linear-gradient(135deg, rgb(111, 104, 221), rgb(144, 137, 237));
+  color: white;
+}
+
+/* Pricing */
+#pricing .card-hover {
+  border: 1px solid #e5e5e5;
+}
+
+/* FAQ */
+#faq p {
+  line-height: 1.5;
+}
+
+/* Privacy Policy Modal */
+.prose {
+  line-height: 1.5;
+}
+
+.fixed.inset-0 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  nav div.hidden.md\\:flex {
+    display: none;
+  }
+
+  header {
+    grid-template-columns: 1fr;
+  }
+
+  #features .grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  #pricing .grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  #faq .grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ===== App.css ===== */
+
+/* ===== Base ===== */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #ffffff;
+  color: #0C0C0C;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ===== Navbar ===== */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #e5e5e5;
+}
+
+nav .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav .nav-links a {
+  margin-right: 1.5rem;
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+
+nav .nav-links a:hover {
+  opacity: 0.7;
+}
+
+/* ===== Hero ===== */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 1rem;
+  gap: 2rem;
+  text-align: left;
+}
+
+header .hero-text {
+  flex: 1 1 500px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+header p {
+  font-size: 1.125rem;
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+header .hero-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+header .hero-image {
+  flex: 1 1 400px;
+  position: relative;
+}
+
+/* ===== Features ===== */
+#features {
+  padding: 4rem 1rem;
+  background-color: #f6f6f8;
+  text-align: center;
+}
+
+#features h2 {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+#features p {
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+#features .grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+/* ===== Plans / Pricing ===== */
+#pricing {
+  padding: 4rem 1rem;
+  text-align: center;
+}
+
+#pricing h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+
+#pricing .plans-grid {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+#pricing .card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  min-width: 280px;
+}
+
+#pricing .card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== FAQ ===== */
+#faq {
+  padding: 4rem 1rem;
+  text-align: center;
+}
+
+#faq h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+
+#faq .grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+/* ===== Buttons ===== */
+button {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* ===== Modal ===== */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 50;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 1rem;
+  max-width: 600px;
+  width: 100%;
+  padding: 2rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Responsividade ===== */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  header .hero-text {
+    flex: 1 1 auto;
+  }
+
+  header .hero-image {
+    flex: 1 1 auto;
+  }
+
+  #pricing .plans-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav .nav-links {
+    display: none;
+  }
+}
